@@ -1,0 +1,46 @@
+# IDE files and settings
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# Build artifacts and compiled output
+build/
+out/
+bin/
+dist/
+target/
+.apt_generated
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# Frontend dependencies
+node_modules/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Secrets
+application-secret.yaml
+
+# Other
+HELP.md
